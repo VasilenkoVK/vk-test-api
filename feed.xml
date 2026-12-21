@@ -6,6 +6,15 @@
 <description>Проверка импорта RSS</description>
 <language>ru</language>
 <item>
+<title>Пример поста из канала (GitHub)</title>
+<link>https://vasilenkovk.github.io/vk-test-api/example5.html</link>
+<guid isPermaLink="true">https://vasilenkovk.github.io/vk-test-api/example5.html</guid>
+<pubDate>Mon, 21 Dec 2026 12:21:42 GMT</pubDate>
+<description><![CDATA[<p><img src="https://vasilenkovk.github.io/vk-test-api/example5.png"/></p><p>Сегодня проверяем, как пост с картинкой выглядит в ВК.</p><p>Здесь есть <b>жирный</b>, <i>курсив</i>, <s>зачёркнутый</s> и <a href="https://example.com/docs">ссылка под словом</a>.</p><blockquote>Цитата из поста</blockquote><ul><li>первый пункт</li><li>второй пункт</li></ul><p>Последний абзац. 🎉</p>]]></description>
+<enclosure url="https://vasilenkovk.github.io/vk-test-api/example5.png" length="6981" type="image/png"/>
+<content:encoded><![CDATA[<p><img src="https://vasilenkovk.github.io/vk-test-api/example5.png"/></p><p>Сегодня проверяем, как пост с картинкой выглядит в ВК.</p><p>Здесь есть <b>жирный</b>, <i>курсив</i>, <s>зачёркнутый</s> и <a href="https://example.com/docs">ссылка под словом</a>.</p><blockquote>Цитата из поста</blockquote><ul><li>первый пункт</li><li>второй пункт</li></ul><p>Последний абзац. 🎉</p>]]></content:encoded>
+</item>
+<item>
 <title>Тест RSS 4: свежая запись</title>
 <link>https://vasilenkovk.github.io/vk-test-api/post4.html</link>
 <guid isPermaLink="true">https://vasilenkovk.github.io/vk-test-api/post4.html</guid>
