@@ -6,6 +6,15 @@
 <description>Проверка импорта RSS</description>
 <language>ru</language>
 <item>
+<title>Тест RSS 4: свежая запись</title>
+<link>https://vasilenkovk.github.io/vk-test-api/post4.html</link>
+<guid isPermaLink="true">https://vasilenkovk.github.io/vk-test-api/post4.html</guid>
+<pubDate>Mon, 21 Dec 2026 10:45:45 GMT</pubDate>
+<description><![CDATA[<p>Запись добавлена после подключения ленты.</p><p><b>Жирный</b>, <i>курсив</i>, <a href="https://example.com/docs">ссылка под словом</a>.</p><p><img src="https://vasilenkovk.github.io/vk-test-api/test.png"/></p>]]></description>
+<enclosure url="https://vasilenkovk.github.io/vk-test-api/test.png" length="73757" type="image/png"/>
+<content:encoded><![CDATA[<p>Запись добавлена после подключения ленты.</p><p><b>Жирный</b>, <i>курсив</i>, <a href="https://example.com/docs">ссылка под словом</a>.</p><p><img src="https://vasilenkovk.github.io/vk-test-api/test.png"/></p>]]></content:encoded>
+</item>
+<item>
 <title>Тест RSS 1: только текст</title>
 <link>https://vasilenkovk.github.io/vk-test-api/post1.html</link>
 <guid isPermaLink="true">https://vasilenkovk.github.io/vk-test-api/post1.html</guid>
