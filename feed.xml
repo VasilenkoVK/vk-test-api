@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Тестовая лента</title>
+<link>https://vasilenkovk.github.io/vk-test-api/</link>
+<description>Проверка импорта RSS</description>
+<language>ru</language>
+<item>
+<title>Тест RSS 1: только текст</title>
+<link>https://vasilenkovk.github.io/vk-test-api/post1.html</link>
+<guid isPermaLink="true">https://vasilenkovk.github.io/vk-test-api/post1.html</guid>
+<pubDate>Mon, 21 Dec 2026 10:39:53 GMT</pubDate>
+<description><![CDATA[<p>Первый абзац.</p><p>Второй абзац.</p>]]></description>
+</item>
+<item>
+<title>Тест RSS 2: картинка</title>
+<link>https://vasilenkovk.github.io/vk-test-api/post2.html</link>
+<guid isPermaLink="true">https://vasilenkovk.github.io/vk-test-api/post2.html</guid>
+<pubDate>Mon, 21 Dec 2026 10:39:54 GMT</pubDate>
+<description><![CDATA[<p>Под текстом должна быть картинка.</p>]]></description>
+<enclosure url="https://vasilenkovk.github.io/vk-test-api/test.png" length="73757" type="image/png"/>
+</item>
+<item>
+<title>Тест RSS 3: форматирование</title>
+<link>https://vasilenkovk.github.io/vk-test-api/post3.html</link>
+<guid isPermaLink="true">https://vasilenkovk.github.io/vk-test-api/post3.html</guid>
+<pubDate>Mon, 21 Dec 2026 10:39:55 GMT</pubDate>
+<description><![CDATA[<p>Обычный абзац.</p><p><b>Жирный</b>, <i>курсив</i>, <u>подчёркнутый</u>, <s>зачёркнутый</s>, <code>код в строке</code>.</p><p><a href="https://example.com/docs">Ссылка под словом</a></p><blockquote>Цитата</blockquote><ul><li>пункт списка</li><li>ещё пункт</li></ul><pre>def hello():
+    print("отступы")</pre><p><img src="https://vasilenkovk.github.io/vk-test-api/test.png"/></p>]]></description>
+<content:encoded><![CDATA[<p>Обычный абзац.</p><p><b>Жирный</b>, <i>курсив</i>, <u>подчёркнутый</u>, <s>зачёркнутый</s>, <code>код в строке</code>.</p><p><a href="https://example.com/docs">Ссылка под словом</a></p><blockquote>Цитата</blockquote><ul><li>пункт списка</li><li>ещё пункт</li></ul><pre>def hello():
+    print("отступы")</pre><p><img src="https://vasilenkovk.github.io/vk-test-api/test.png"/></p>]]></content:encoded>
+</item>
+</channel>
+</rss>
